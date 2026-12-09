@@ -53,9 +53,9 @@
     "url": "https://github.com/1Money-Co/1money-mcp"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "dotenv": "^17.2.3",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^22.19.7",
